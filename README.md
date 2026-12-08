@@ -115,3 +115,15 @@ Information Technology Student | Aspiring Software Developer
 **One Problem at a Time!**
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0661-image-smoother](https://github.com/Navanthika13/Leetcode-solution/tree/master/0661-image-smoother) |
+## Matrix
+|  |
+| ------- |
+| [0661-image-smoother](https://github.com/Navanthika13/Leetcode-solution/tree/master/0661-image-smoother) |
+<!---LeetCode Topics End-->
